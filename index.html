@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <!--META viewport jeste vidno polje ekrana, responzivan znaci prilagodjen za recimo mobilne uredjaje-->
+        <!--Viewport se inspectuje preko ikonice za telefon, na levoj strani kad kliknemo na Inspect page--> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <!--sirina ekrana odgovara uredjaju koji otvara tu stranicu, bez zumiranja(1.0)-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="css/style.css">  <!--lokacija je sada u folderu CSS-->
+    </head>
+    <body>
+        <section class="flex column-mob vh-100">  <!--ovako pisemo klase-pojedinacno, jer ih je lakse posle ponovo koristiti-->
+                                    <!--ako klasa pojedinacno ima mnogo elemenata-tesko ju je posle ponovo iakoristiti-->
+            <div class="w-45">
+                <img class="image" src="images/Mercedes.jpg" alt="Mercedes">
+            </div>
+            <div class="w-10 middleColor">
+                <p class="rotate">Mercedes GLK 4500</p>
+            </div>
+            <article class="w-45 content">
+                <h1>Driving season is starting</h1>
+                <hr class="underline"> <!--ovako pisemo podvuceno ispod teksta-trenutno undrline ispoh headera h1-->
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, totam consequuntur.
+                   Illo aliquam cumque tenetur temporibus laboriosam dolores repellat provident a sit tempora possimus odio,
+                   iste, corporis, laborum labore est?</p>
+                
+                   
+            </article>
+        </section>   
+    </body>
+</html>

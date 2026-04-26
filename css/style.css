@@ -1,0 +1,81 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Montserrat", sans-serif;  /*svi tekstualni elementi u kodu ce imati ovaj font*/
+}
+.w-45 {
+    width: 45%;
+    background-color: white;
+}
+.w-10 {
+    width: 10%;    
+}
+.middleColor {
+    background-color: rgb(215, 156, 79);
+}
+.flex {
+    display: flex;
+}
+.vh-100 {
+    height: 100vh;
+}
+.image {
+    width: 100%;
+    height: 100%;
+}
+.rotate {
+    transform: rotate(90deg); /*ovako rotitamo text za 90 stepeni, u smeru na desno*/
+    white-space: nowrap;  /*da se text ne mota-da zadrzi 1 kolonu*/
+    margin-top: 250px;
+    font-size: 2rem;
+    transition: 2s ease;  /*vreme za koje odlazemo dogadjaj efekta hover-a, i produzavamo nakon prestanka hover-a*/
+}
+.rotate:hover {   /*ovako dobijamo efekat dogadjaja-prelaska misem preko funkcije .rotate paragrafa*/
+    color: white;   /*font paragrafa menja boju nakon hover-a*/
+    cursor: pointer;  /*dobijamo kursor nakon hover-a preko paragrafa,u vidu strelice-pokazivaca*/
+    
+
+}
+.content {
+    padding: 4rem;
+}
+.content h1 {
+    font-size: 2.5rem;
+}
+.content p {
+    font-size: 1.5rem;
+}
+.underline {
+    height: 5px;
+    background-color: black;
+    border: 1px solid black;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    transition: 2s ease;
+    width: 100%;    /*duzina linije pre tranzicije mora biti definisana tj width =...*/
+}
+.underline:hover {
+    width: 10%;     /*duzina linije nakon tranzicije */
+}
+
+
+/*Responsive meta tag se pis uvek na kraju CSS koda, poslednji kod*/
+@media only screen and (max-width:640px)
+{
+    .column-mob {
+        flex-direction: column;   
+    }
+    .w-45, .w-10 {      /*ovako pozivamo 2 klase istovremeno, sa zarezom izmedju njihovih naziva*/
+        width: 100%;
+    } 
+    .rotate {
+        transform: rotate(0deg);    /*ne zelimo rotaciju na mobilnom uredjaju*/ 
+        margin-top: 0px;         /*ne zelimo marginu od vrha bloka*/
+        text-align: center;
+        padding: 10px;
+    } 
+    .content {
+        padding: 0px;
+        margin-top: 10px;
+    } 
+}
